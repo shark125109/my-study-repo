@@ -1,0 +1,4 @@
+Model,Training Time (s)
+Decision Tree (Custom),14.761374235153198
+Random Forest (sklearn),7.251306056976318
+CNN (PyTorch),8.369176149368286
